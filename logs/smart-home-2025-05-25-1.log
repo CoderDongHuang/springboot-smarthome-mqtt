@@ -1,0 +1,2134 @@
+2025-05-25 17:21:17.899 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:21:17.930 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 32068 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:21:17.933 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:21:17.934 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:21:18.366 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.smarthome.SmartHomeApplication]
+2025-05-25 17:21:18.425 [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.smarthome.SmartHomeApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:178) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:415) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:287) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:344) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:115) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:771) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:589) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:733) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:435) [spring-boot-3.1.0.jar:3.1.0]
+
+
+
+	40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	q
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:311) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1305) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1294) [spring-boot-3.1.0.jar:3.1.0]
+	at com.smarthome.SmartHomeApplication.main(SmartHomeApplication.java:9) [classes/:?]
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'mqttMessageHandler' for bean class [com.smarthome.mqtt.MqttMessageHandler] conflicts with existing, non-compatible bean definition of same name and class [com.smarthome.handler.MqttMessageHandler]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:289) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:243) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:196) ~[spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:164) ~[spring-context-6.0.9.jar:6.0.9]
+	... 13 more
+2025-05-25 17:22:37.159 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:22:37.192 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 51268 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:22:37.196 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:22:37.197 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:22:38.164 [main] INFO  org.springframework.integration.config.DefaultConfiguringBeanFactoryPostProcessor - No bean named 'errorChannel' has been explicitly defined. Therefore, a default PublishSubscribeChannel will be created.
+2025-05-25 17:22:38.180 [main] INFO  org.springframework.integration.config.DefaultConfiguringBeanFactoryPostProcessor - No bean named 'integrationHeaderChannelRegistry' has been explicitly defined. Therefore, a default DefaultHeaderChannelRegistry will be created.
+2025-05-25 17:22:38.730 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-05-25 17:22:38.761 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-25 17:22:38.764 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:22:38.764 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:22:38.856 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:22:38.857 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1601 ms
+2025-05-25 17:22:39.532 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:22:39.547 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:22:39.548 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:22:39.552 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:22:40.151 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - Adding {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2025-05-25 17:22:40.152 [main] INFO  org.springframework.integration.channel.PublishSubscribeChannel - Channel 'smart-home-mqtt.errorChannel' has 1 subscriber(s).
+2025-05-25 17:22:40.152 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - started bean '_org.springframework.integration.errorLogger'
+2025-05-25 17:22:40.153 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-25 17:22:40.157 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-05-25 17:22:40.158 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - Removing {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2025-05-25 17:22:40.158 [main] INFO  org.springframework.integration.channel.PublishSubscribeChannel - Channel 'smart-home-mqtt.errorChannel' has 0 subscriber(s).
+2025-05-25 17:22:40.158 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - stopped bean '_org.springframework.integration.errorLogger'
+2025-05-25 17:22:40.162 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2025-05-25 17:22:40.162 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-25 17:22:40.171 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-05-25 17:22:40.172 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2025-05-25 17:22:40.184 [main] INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-25 17:22:40.208 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-05-25 17:24:13.593 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:24:13.640 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 23732 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:24:13.644 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:24:13.645 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:24:14.432 [main] INFO  org.springframework.integration.config.DefaultConfiguringBeanFactoryPostProcessor - No bean named 'errorChannel' has been explicitly defined. Therefore, a default PublishSubscribeChannel will be created.
+2025-05-25 17:24:14.440 [main] INFO  org.springframework.integration.config.DefaultConfiguringBeanFactoryPostProcessor - No bean named 'integrationHeaderChannelRegistry' has been explicitly defined. Therefore, a default DefaultHeaderChannelRegistry will be created.
+2025-05-25 17:24:14.984 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-05-25 17:24:14.995 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:24:14.995 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:24:14.996 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:24:15.140 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:24:15.147 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1446 ms
+2025-05-25 17:24:15.927 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:24:15.956 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:24:15.957 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:24:15.965 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:24:16.647 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - Adding {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2025-05-25 17:24:16.648 [main] INFO  org.springframework.integration.channel.PublishSubscribeChannel - Channel 'smart-home-mqtt.errorChannel' has 1 subscriber(s).
+2025-05-25 17:24:16.649 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - started bean '_org.springframework.integration.errorLogger'
+2025-05-25 17:24:16.650 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:24:16.690 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8081 (http) with context path ''
+2025-05-25 17:24:16.708 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.679 seconds (process running for 4.93)
+2025-05-25 17:33:23.155 [SpringApplicationShutdownHook] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - Removing {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2025-05-25 17:33:23.159 [SpringApplicationShutdownHook] INFO  org.springframework.integration.channel.PublishSubscribeChannel - Channel 'smart-home-mqtt.errorChannel' has 0 subscriber(s).
+2025-05-25 17:33:23.160 [SpringApplicationShutdownHook] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - stopped bean '_org.springframework.integration.errorLogger'
+2025-05-25 17:33:30.990 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:33:31.092 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 51660 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:33:31.099 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:33:31.101 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:33:32.183 [main] INFO  org.springframework.integration.config.DefaultConfiguringBeanFactoryPostProcessor - No bean named 'errorChannel' has been explicitly defined. Therefore, a default PublishSubscribeChannel will be created.
+2025-05-25 17:33:32.195 [main] INFO  org.springframework.integration.config.DefaultConfiguringBeanFactoryPostProcessor - No bean named 'integrationHeaderChannelRegistry' has been explicitly defined. Therefore, a default DefaultHeaderChannelRegistry will be created.
+2025-05-25 17:33:33.083 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2025-05-25 17:33:33.101 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:33:33.101 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:33:33.103 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:33:33.230 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:33:33.232 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2024 ms
+2025-05-25 17:33:33.789 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:33:33.806 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:33:33.807 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:33:33.814 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:33:34.446 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - Adding {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2025-05-25 17:33:34.447 [main] INFO  org.springframework.integration.channel.PublishSubscribeChannel - Channel 'smart-home-mqtt.errorChannel' has 1 subscriber(s).
+2025-05-25 17:33:34.448 [main] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - started bean '_org.springframework.integration.errorLogger'
+2025-05-25 17:33:34.450 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:33:34.502 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8081 (http) with context path ''
+2025-05-25 17:33:34.528 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 4.026 seconds (process running for 5.134)
+2025-05-25 17:35:10.655 [SpringApplicationShutdownHook] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - Removing {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2025-05-25 17:35:10.655 [SpringApplicationShutdownHook] INFO  org.springframework.integration.channel.PublishSubscribeChannel - Channel 'smart-home-mqtt.errorChannel' has 0 subscriber(s).
+2025-05-25 17:35:10.656 [SpringApplicationShutdownHook] INFO  org.springframework.integration.endpoint.EventDrivenConsumer - stopped bean '_org.springframework.integration.errorLogger'
+2025-05-25 17:35:14.365 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:35:14.419 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 7448 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:35:14.424 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:35:14.427 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:35:15.927 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:35:15.929 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:35:15.930 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:35:16.181 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:35:16.791 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:35:16.808 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:35:16.809 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:35:16.819 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:35:17.334 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:35:17.393 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.521 seconds (process running for 4.524)
+2025-05-25 17:45:30.564 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:45:30.612 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 46744 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:45:30.614 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:45:30.615 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:45:32.324 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:45:32.325 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:45:32.325 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:45:32.461 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:45:32.972 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:45:32.990 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:45:32.991 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:45:32.997 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:45:33.564 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:45:33.611 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.618 seconds (process running for 4.676)
+2025-05-25 17:50:09.051 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:50:09.077 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 51028 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:50:09.080 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:50:09.082 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:50:10.811 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:50:10.812 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:50:10.813 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:50:10.903 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:50:11.499 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:50:11.538 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:50:11.539 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:50:11.548 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:50:12.132 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:50:12.169 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.608 seconds (process running for 4.992)
+2025-05-25 17:53:32.798 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 17:53:32.833 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 48640 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 17:53:32.836 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 17:53:32.837 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 17:53:34.314 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:53:34.316 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 17:53:34.316 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 17:53:34.458 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 17:53:35.256 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 17:53:35.293 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 17:53:35.294 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 17:53:35.304 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 17:53:35.869 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 17:53:35.924 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.716 seconds (process running for 4.684)
+2025-05-25 18:08:24.875 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:08:24.904 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 56228 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:08:24.907 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:08:24.908 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:08:26.387 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:08:26.387 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:08:26.388 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:08:26.483 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:08:26.937 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 18:08:26.980 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 18:08:26.984 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 18:08:26.996 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 18:08:27.111 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 18:08:27.129 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip
+2025-05-25 18:08:28.005 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:08:28.061 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.56 seconds (process running for 4.867)
+2025-05-25 18:09:05.861 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:09:05.933 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] INFO  com.smarthome.service.SmartHomeService - 保存家居环境信息 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:09:05.982 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 18:09:07.556 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] ERROR com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Exception during pool initialization.
+java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar:?]
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:159) ~[spring-jdbc-6.0.9.jar:6.0.9]
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:117) ~[spring-jdbc-6.0.9.jar:6.0.9]
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:80) ~[spring-jdbc-6.0.9.jar:6.0.9]
+	at org.mybatis.spring.transaction.SpringManagedTransaction.openConnection(SpringManagedTransaction.java:80) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at org.mybatis.spring.transaction.SpringManagedTransaction.getConnection(SpringManagedTransaction.java:67) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at org.apache.ibatis.executor.BaseExecutor.getConnection(BaseExecutor.java:337) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:86) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:49) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:194) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:181) ~[mybatis-3.5.10.jar:3.5.10]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at jdk.proxy2.$Proxy82.insert(Unknown Source) ~[?:?]
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:272) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:59) ~[mybatis-plus-core-3.5.3.1.jar:3.5.3.1]
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:148) ~[mybatis-plus-core-3.5.3.1.jar:3.5.3.1]
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.3.1.jar:3.5.3.1]
+	at jdk.proxy2.$Proxy88.insert(Unknown Source) ~[?:?]
+	at com.baomidou.mybatisplus.extension.service.IService.save(IService.java:63) ~[mybatis-plus-extension-3.5.3.1.jar:3.5.3.1]
+	at com.smarthome.service.SmartHomeService.saveHomeInfo(SmartHomeService.java:27) ~[classes/:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:698) ~[spring-aop-6.0.9.jar:6.0.9]
+	at com.smarthome.service.SmartHomeService$$SpringCGLIB$$0.saveHomeInfo(<generated>) ~[classes/:?]
+	at com.smarthome.handler.MqttMessageHandler.handleHomeInfo(MqttMessageHandler.java:52) ~[classes/:?]
+	at com.smarthome.handler.MqttMessageHandler.handleMessage(MqttMessageHandler.java:31) ~[classes/:?]
+	at com.smarthome.config.MqttConfig.lambda$handler$0(MqttConfig.java:134) ~[classes/:?]
+	at org.springframework.integration.handler.ReplyProducingMessageHandlerWrapper.handleRequestMessage(ReplyProducingMessageHandlerWrapper.java:59) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.handler.AbstractReplyProducingMessageHandler.handleMessageInternal(AbstractReplyProducingMessageHandler.java:136) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.handler.AbstractMessageHandler.doHandleMessage(AbstractMessageHandler.java:105) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.handler.AbstractMessageHandler.handleMessage(AbstractMessageHandler.java:73) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.dispatcher.AbstractDispatcher.tryOptimizedDispatch(AbstractDispatcher.java:115) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.dispatcher.UnicastingDispatcher.doDispatch(UnicastingDispatcher.java:133) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.dispatcher.UnicastingDispatcher.dispatch(UnicastingDispatcher.java:106) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractSubscribableChannel.doSend(AbstractSubscribableChannel.java:72) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractMessageChannel.sendInternal(AbstractMessageChannel.java:373) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractMessageChannel.send(AbstractMessageChannel.java:327) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractMessageChannel.send(AbstractMessageChannel.java:297) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.messaging.core.GenericMessagingTemplate.doSend(GenericMessagingTemplate.java:187) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.messaging.core.GenericMessagingTemplate.doSend(GenericMessagingTemplate.java:166) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.messaging.core.GenericMessagingTemplate.doSend(GenericMessagingTemplate.java:47) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.messaging.core.AbstractMessageSendingTemplate.send(AbstractMessageSendingTemplate.java:109) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.integration.endpoint.MessageProducerSupport.lambda$sendMessage$1(MessageProducerSupport.java:262) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at io.micrometer.observation.Observation.lambda$observe$0(Observation.java:493) ~[micrometer-observation-1.11.0.jar:1.11.0]
+	at io.micrometer.observation.Observation.observeWithContext(Observation.java:603) ~[micrometer-observation-1.11.0.jar:1.11.0]
+	at io.micrometer.observation.Observation.observe(Observation.java:492) ~[micrometer-observation-1.11.0.jar:1.11.0]
+	at org.springframework.integration.endpoint.MessageProducerSupport.sendMessage(MessageProducerSupport.java:262) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.messageArrived(MqttPahoMessageDrivenChannelAdapter.java:349) ~[spring-integration-mqtt-6.1.0.jar:6.1.0]
+	at org.eclipse.paho.client.mqttv3.internal.CommsCallback.deliverMessage(CommsCallback.java:511) [org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.internal.CommsCallback.handleMessage(CommsCallback.java:417) [org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.internal.CommsCallback.run(CommsCallback.java:214) [org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at java.lang.Thread.run(Thread.java:842) [?:?]
+2025-05-25 18:09:07.574 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] ERROR com.smarthome.handler.MqttMessageHandler - 处理MQTT消息失败: null
+2025-05-25 18:11:38.310 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:11:38.311 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] INFO  com.smarthome.service.SmartHomeService - 保存家居环境信息 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:11:38.312 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 18:11:39.364 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] ERROR com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Exception during pool initialization.
+java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar:?]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar:?]
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:159) ~[spring-jdbc-6.0.9.jar:6.0.9]
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:117) ~[spring-jdbc-6.0.9.jar:6.0.9]
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:80) ~[spring-jdbc-6.0.9.jar:6.0.9]
+	at org.mybatis.spring.transaction.SpringManagedTransaction.openConnection(SpringManagedTransaction.java:80) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at org.mybatis.spring.transaction.SpringManagedTransaction.getConnection(SpringManagedTransaction.java:67) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at org.apache.ibatis.executor.BaseExecutor.getConnection(BaseExecutor.java:337) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:86) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:49) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:194) ~[mybatis-3.5.10.jar:3.5.10]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:181) ~[mybatis-3.5.10.jar:3.5.10]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at jdk.proxy2.$Proxy82.insert(Unknown Source) ~[?:?]
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:272) ~[mybatis-spring-2.0.7.jar:2.0.7]
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:59) ~[mybatis-plus-core-3.5.3.1.jar:3.5.3.1]
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:148) ~[mybatis-plus-core-3.5.3.1.jar:3.5.3.1]
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89) ~[mybatis-plus-core-3.5.3.1.jar:3.5.3.1]
+	at jdk.proxy2.$Proxy88.insert(Unknown Source) ~[?:?]
+	at com.baomidou.mybatisplus.extension.service.IService.save(IService.java:63) ~[mybatis-plus-extension-3.5.3.1.jar:3.5.3.1]
+	at com.smarthome.service.SmartHomeService.saveHomeInfo(SmartHomeService.java:27) ~[classes/:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:698) ~[spring-aop-6.0.9.jar:6.0.9]
+	at com.smarthome.service.SmartHomeService$$SpringCGLIB$$0.saveHomeInfo(<generated>) ~[classes/:?]
+	at com.smarthome.handler.MqttMessageHandler.handleHomeInfo(MqttMessageHandler.java:52) ~[classes/:?]
+	at com.smarthome.handler.MqttMessageHandler.handleMessage(MqttMessageHandler.java:31) ~[classes/:?]
+	at com.smarthome.config.MqttConfig.lambda$handler$0(MqttConfig.java:134) ~[classes/:?]
+	at org.springframework.integration.handler.ReplyProducingMessageHandlerWrapper.handleRequestMessage(ReplyProducingMessageHandlerWrapper.java:59) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.handler.AbstractReplyProducingMessageHandler.handleMessageInternal(AbstractReplyProducingMessageHandler.java:136) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.handler.AbstractMessageHandler.doHandleMessage(AbstractMessageHandler.java:105) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.handler.AbstractMessageHandler.handleMessage(AbstractMessageHandler.java:73) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.dispatcher.AbstractDispatcher.tryOptimizedDispatch(AbstractDispatcher.java:115) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.dispatcher.UnicastingDispatcher.doDispatch(UnicastingDispatcher.java:133) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.dispatcher.UnicastingDispatcher.dispatch(UnicastingDispatcher.java:106) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractSubscribableChannel.doSend(AbstractSubscribableChannel.java:72) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractMessageChannel.sendInternal(AbstractMessageChannel.java:373) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractMessageChannel.send(AbstractMessageChannel.java:327) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.channel.AbstractMessageChannel.send(AbstractMessageChannel.java:297) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.messaging.core.GenericMessagingTemplate.doSend(GenericMessagingTemplate.java:187) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.messaging.core.GenericMessagingTemplate.doSend(GenericMessagingTemplate.java:166) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.messaging.core.GenericMessagingTemplate.doSend(GenericMessagingTemplate.java:47) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.messaging.core.AbstractMessageSendingTemplate.send(AbstractMessageSendingTemplate.java:109) ~[spring-messaging-6.0.9.jar:6.0.9]
+	at org.springframework.integration.endpoint.MessageProducerSupport.lambda$sendMessage$1(MessageProducerSupport.java:262) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at io.micrometer.observation.Observation.lambda$observe$0(Observation.java:493) ~[micrometer-observation-1.11.0.jar:1.11.0]
+	at io.micrometer.observation.Observation.observeWithContext(Observation.java:603) ~[micrometer-observation-1.11.0.jar:1.11.0]
+	at io.micrometer.observation.Observation.observe(Observation.java:492) ~[micrometer-observation-1.11.0.jar:1.11.0]
+	at org.springframework.integration.endpoint.MessageProducerSupport.sendMessage(MessageProducerSupport.java:262) ~[spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.messageArrived(MqttPahoMessageDrivenChannelAdapter.java:349) ~[spring-integration-mqtt-6.1.0.jar:6.1.0]
+	at org.eclipse.paho.client.mqttv3.internal.CommsCallback.deliverMessage(CommsCallback.java:511) [org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.internal.CommsCallback.handleMessage(CommsCallback.java:417) [org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.internal.CommsCallback.run(CommsCallback.java:214) [org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at java.lang.Thread.run(Thread.java:842) [?:?]
+2025-05-25 18:11:39.367 [MQTT Call: smart-home-server-b7cad2f2-45cb-4904-a819-2370cdc7932f-inbound] ERROR com.smarthome.handler.MqttMessageHandler - 处理MQTT消息失败: null
+2025-05-25 18:11:58.661 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:11:58.725 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 16884 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:11:58.731 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:11:58.732 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:12:00.654 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:12:00.655 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:12:00.655 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:12:00.745 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:12:01.453 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 18:12:01.510 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 18:12:01.512 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 18:12:01.520 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 18:12:01.615 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 18:12:01.627 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip
+2025-05-25 18:12:02.678 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:12:02.718 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 4.495 seconds (process running for 5.619)
+2025-05-25 18:12:06.678 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:12:06.680 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:12:06.680 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理家居环境信息: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:12:06.785 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 解析家居环境信息成功 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:12:06.785 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] DEBUG com.smarthome.service.SmartHomeService - 开始保存家居环境信息: SmartHomeData.HomeInfo(id=null, temp=25, light=800, time=2024-05-25 18:00:00)
+2025-05-25 18:12:06.839 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 18:12:07.058 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@44a135c4
+2025-05-25 18:12:07.059 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-25 18:12:07.147 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.smarthome.service.SmartHomeService - 家居环境信息保存成功 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:12:07.147 [MQTT Call: smart-home-server-2e5645fe-bc89-4a34-89b1-eb32960eac4e-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 家居环境信息保存成功
+2025-05-25 18:13:50.340 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-25 18:13:50.374 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-25 18:14:07.320 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:14:07.350 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 48548 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:14:07.353 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:14:07.354 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:14:09.519 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:14:09.522 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:14:09.523 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:14:09.681 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:14:10.208 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 18:14:10.231 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 18:14:10.232 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 18:14:10.238 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 18:14:10.303 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 18:14:10.313 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip
+2025-05-25 18:14:11.298 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:14:11.346 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 4.494 seconds (process running for 5.537)
+2025-05-25 18:14:14.642 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:14:14.754 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 家居环境 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:14:14.795 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 18:14:14.999 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a5574ba
+2025-05-25 18:14:15.000 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-25 18:16:32.503 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:16:32.504 [MQTT Call: smart-home-server-66d3a940-78af-475c-8dd2-98f447fd616b-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 家居环境 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:16:51.687 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-25 18:16:51.718 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-25 18:17:00.109 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:17:00.201 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 48792 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:17:00.205 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:17:00.207 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:17:02.079 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:17:02.080 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:17:02.080 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:17:02.167 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:17:02.958 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 18:17:02.998 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 18:17:02.999 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 18:17:03.010 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 18:17:03.101 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 18:17:03.116 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip
+2025-05-25 18:17:04.258 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:17:04.321 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 4.846 seconds (process running for 6.326)
+2025-05-25 18:17:09.656 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:17:09.656 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: subHome, 内容: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:17:09.656 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理家居环境信息: {
+    "temp": 25,
+    "light": 800,
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:17:09.735 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 解析家居环境信息成功 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:17:09.736 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] DEBUG com.smarthome.service.SmartHomeService - 开始保存家居环境信息: SmartHomeData.HomeInfo(id=null, temp=25, light=800, time=2024-05-25 18:00:00)
+2025-05-25 18:17:09.779 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 18:17:09.946 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@44159896
+2025-05-25 18:17:09.948 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-25 18:17:09.999 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.service.SmartHomeService - 家居环境信息保存成功 - 温度: 25°C, 光照: 800, 时间: 2024-05-25 18:00:00
+2025-05-25 18:17:09.999 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 家居环境信息保存成功
+2025-05-25 18:17:58.063 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subTempTip, 内容: {
+    "tip": 0, 
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:17:58.063 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: subTempTip, 内容: {
+    "tip": 0, 
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:17:58.063 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理火灾报警信息: {
+    "tip": 0, 
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:17:58.074 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 解析火灾报警信息成功 - 状态: 火灾警告, 时间: 2024-05-25 18:00:00
+2025-05-25 18:17:58.075 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] DEBUG com.smarthome.service.SmartHomeService - 开始保存火灾报警信息: SmartHomeData.FireAlert(id=null, tip=0, time=2024-05-25 18:00:00)
+2025-05-25 18:17:58.103 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.service.SmartHomeService - 火灾报警信息保存成功 - 状态: 火灾警告, 时间: 2024-05-25 18:00:00
+2025-05-25 18:17:58.103 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 火灾报警信息保存成功
+2025-05-25 18:18:23.318 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.config.MqttConfig - 收到MQTT消息 - 主题: subControlTip, 内容: {
+    "light": 1, 
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:18:23.318 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: subControlTip, 内容: {
+    "light": 1, 
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:18:23.318 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理灯光控制信息: {
+    "light": 1, 
+    "time": "2024-05-25 18:00:00"
+}
+2025-05-25 18:18:23.322 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 解析灯光控制信息成功 - 状态: 开灯, 时间: 2024-05-25 18:00:00
+2025-05-25 18:18:23.325 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] DEBUG com.smarthome.service.SmartHomeService - 开始保存灯光控制信息: SmartHomeData.LightControl(id=null, light=1, time=2024-05-25 18:00:00)
+2025-05-25 18:18:23.339 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.service.SmartHomeService - 灯光控制信息保存成功 - 状态: 开灯, 时间: 2024-05-25 18:00:00
+2025-05-25 18:18:23.339 [MQTT Call: smart-home-server-23c47a07-0f51-4f92-b8e0-d0112a1970ca-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 灯光控制信息保存成功
+2025-05-25 18:23:24.138 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-25 18:23:24.161 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-25 18:23:30.001 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:23:30.032 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 57668 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:23:30.035 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:23:30.036 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:23:31.816 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:23:31.817 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:23:31.817 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:23:31.961 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:23:32.628 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'mqttConfig': Unsatisfied dependency expressed through field 'mqttMessageHandler': Error creating bean with name 'mqttMessageHandler': Unsatisfied dependency expressed through field 'mqttHandler': Error creating bean with name 'mqttConfig': Requested bean is currently in creation: Is there an unresolvable circular reference?
+2025-05-25 18:23:32.637 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-25 18:23:32.702 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+┌─────┐
+|  mqttConfig (field private com.smarthome.handler.MqttMessageHandler com.smarthome.config.MqttConfig.mqttMessageHandler)
+↑     ↓
+|  mqttMessageHandler (field private org.springframework.integration.mqtt.outbound.MqttPahoMessageHandler com.smarthome.handler.MqttMessageHandler.mqttHandler)
+└─────┘
+
+
+Action:
+
+Relying upon circular references is discouraged and they are prohibited by default. Update your application to remove the dependency cycle between beans. As a last resort, it may be possible to break the cycle automatically by setting spring.main.allow-circular-references to true.
+
+2025-05-25 18:24:57.855 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:24:57.905 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 42444 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:24:57.909 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:24:57.910 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:24:58.591 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'mqttMessageHandler' defined in class path resource [com/campus/config/MqttConfig.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=mqttConfig; factoryMethodName=mqttMessageHandler; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [com/campus/config/MqttConfig.class]] for bean 'mqttMessageHandler' since there is already [Generic bean: class [com.smarthome.handler.MqttMessageHandler]; scope=singleton; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [D:\java-project-mod\springboot-smarthome-mqtt\target\classes\com\campus\handler\MqttMessageHandler.class]] bound.
+2025-05-25 18:24:58.672 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'mqttMessageHandler', defined in class path resource [com/campus/config/MqttConfig.class], could not be registered. A bean with that name has already been defined in file [D:\java-project-mod\springboot-smarthome-mqtt\target\classes\com\campus\handler\MqttMessageHandler.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2025-05-25 18:25:53.515 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:25:53.577 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 26748 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:25:53.583 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:25:53.585 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:25:55.340 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:25:55.342 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:25:55.344 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:25:55.480 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:25:56.072 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'mqttMessageHandler': Unsatisfied dependency expressed through field 'mqttHandler': No qualifying bean of type 'org.springframework.integration.mqtt.outbound.MqttPahoMessageHandler' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2025-05-25 18:25:56.075 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-25 18:25:56.103 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field mqttHandler in com.smarthome.handler.MqttMessageHandler required a bean of type 'org.springframework.integration.mqtt.outbound.MqttPahoMessageHandler' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.integration.mqtt.outbound.MqttPahoMessageHandler' in your configuration.
+
+2025-05-25 18:26:47.000 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 18:26:47.062 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 30780 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 18:26:47.070 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-05-25 18:26:47.073 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 18:26:48.633 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:26:48.634 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 18:26:48.635 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 18:26:48.754 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 18:26:49.433 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 18:26:49.439 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 18:26:49.461 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 18:26:49.466 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 18:26:49.521 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 18:26:49.529 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip, pubHistory, pubLighting
+2025-05-25 18:26:50.470 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 18:26:50.511 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 4.03 seconds (process running for 5.104)
+2025-05-25 18:27:19.894 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubHistory, 内容: {
+  "search": 0
+}
+2025-05-25 18:27:19.895 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理历史记录查询: {
+  "search": 0
+}
+2025-05-25 18:27:19.984 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.service.SmartHomeService - 查询火灾报警历史
+2025-05-25 18:27:20.040 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 18:27:20.455 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@11cdfa76
+2025-05-25 18:27:20.457 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-25 18:27:21.208 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 火灾历史记录查询成功
+2025-05-25 18:27:35.814 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubHistory, 内容: {
+  "search": 1
+}
+2025-05-25 18:27:35.815 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理历史记录查询: {
+  "search": 1
+}
+2025-05-25 18:27:35.815 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.service.SmartHomeService - 查询灯光控制历史
+2025-05-25 18:27:35.827 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 灯光控制历史记录查询成功
+2025-05-25 18:28:17.804 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubLighting, 内容: {
+  "light": 1,
+  "time": "14:08:55"
+}
+2025-05-25 18:28:17.804 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理灯光控制命令: {
+  "light": 1,
+  "time": "14:08:55"
+}
+2025-05-25 18:28:17.826 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 解析灯光控制命令成功 - 状态: 开灯, 时间: 14:08:55
+2025-05-25 18:28:17.826 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.service.SmartHomeService - 开始保存灯光控制信息: SmartHomeData.LightControl(id=null, light=1, time=14:08:55)
+2025-05-25 18:28:17.840 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.service.SmartHomeService - 灯光控制信息保存成功 - 状态: 开灯, 时间: 14:08:55
+2025-05-25 18:28:17.841 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 灯光控制命令执行成功
+2025-05-25 18:28:59.037 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubLighting, 内容: {
+  "light": 0,
+  "time": "14:08:55"
+}
+2025-05-25 18:28:59.037 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理灯光控制命令: {
+  "light": 0,
+  "time": "14:08:55"
+}
+2025-05-25 18:28:59.038 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 解析灯光控制命令成功 - 状态: 关灯, 时间: 14:08:55
+2025-05-25 18:28:59.038 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.service.SmartHomeService - 开始保存灯光控制信息: SmartHomeData.LightControl(id=null, light=0, time=14:08:55)
+2025-05-25 18:28:59.050 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.service.SmartHomeService - 灯光控制信息保存成功 - 状态: 关灯, 时间: 14:08:55
+2025-05-25 18:28:59.051 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 灯光控制命令执行成功
+2025-05-25 18:29:40.593 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubHistory, 内容: {
+  "search": 1
+}
+2025-05-25 18:29:40.594 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] DEBUG com.smarthome.handler.MqttMessageHandler - 开始处理历史记录查询: {
+  "search": 1
+}
+2025-05-25 18:29:40.594 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.service.SmartHomeService - 查询灯光控制历史
+2025-05-25 18:29:40.609 [MQTT Call: smart-home-server-a06e5b15-44d9-4126-9b96-440824f67e23-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 灯光控制历史记录查询成功
+2025-05-25 19:45:28.587 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 19:45:28.617 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 17912 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 19:45:28.620 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 19:45:30.733 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:30.734 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 19:45:30.734 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 19:45:30.945 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 19:45:31.680 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 19:45:31.686 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 19:45:31.713 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 19:45:31.716 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 19:45:31.784 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 19:45:31.793 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip, pubHistory, pubLighting
+2025-05-25 19:45:32.904 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:32.909 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-05-25 19:45:37.928 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:37.929 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-25 19:45:37.938 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:37.939 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:37.962 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-05-25 19:45:46.328 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 19:45:46.363 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 57924 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 19:45:46.367 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 19:45:48.262 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:48.266 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 19:45:48.267 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 19:45:48.531 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 19:45:49.227 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 19:45:49.232 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 19:45:49.253 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 19:45:49.255 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 19:45:49.318 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 19:45:49.328 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip, pubHistory, pubLighting
+2025-05-25 19:45:50.532 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:50.542 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-05-25 19:45:55.565 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:55.566 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-25 19:45:55.577 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:55.578 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:45:55.614 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-05-25 19:50:36.195 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-05-25 19:50:36.224 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 55264 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-05-25 19:50:36.228 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-25 19:50:37.855 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:50:37.855 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-25 19:50:37.856 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-05-25 19:50:37.959 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-05-25 19:50:38.563 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息发送处理器...
+2025-05-25 19:50:38.569 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT客户端...
+2025-05-25 19:50:38.619 [main] INFO  com.smarthome.config.MqttConfig - MQTT客户端配置完成 - Broker: tcp://localhost:1883
+2025-05-25 19:50:38.626 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息发送处理器配置完成
+2025-05-25 19:50:38.707 [main] INFO  com.smarthome.config.MqttConfig - 正在配置MQTT消息订阅...
+2025-05-25 19:50:38.723 [main] INFO  com.smarthome.config.MqttConfig - MQTT消息订阅配置完成 - 主题: subHome, subTempTip, subControlTip, pubHistory, pubLighting
+2025-05-25 19:50:39.605 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-05-25 19:50:39.653 [main] INFO  com.smarthome.SmartHomeApplication - Started SmartHomeApplication in 3.801 seconds (process running for 5.023)
+2025-05-25 19:50:45.495 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubHistory, 内容: {
+  "search": 1
+}
+2025-05-25 19:50:45.525 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.smarthome.service.SmartHomeService - 查询灯光控制历史
+2025-05-25 19:50:45.550 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-25 19:50:45.762 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@62cadcc4
+2025-05-25 19:50:45.764 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-25 19:50:46.256 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 灯光控制历史记录查询成功
+2025-05-25 19:50:52.382 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 收到MQTT消息 - 主题: pubHistory, 内容: {
+  "search": 0
+}
+2025-05-25 19:50:52.383 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.smarthome.service.SmartHomeService - 查询火灾报警历史
+2025-05-25 19:50:52.401 [MQTT Call: smart-home-server-de7a78bc-b376-443a-a442-b2b44b87afaa-inbound] INFO  com.smarthome.handler.MqttMessageHandler - 火灾历史记录查询成功
+2025-05-25 19:51:18.193 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-25 19:51:18.225 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

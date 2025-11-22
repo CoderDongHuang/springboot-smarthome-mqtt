@@ -1,0 +1,65 @@
+2025-11-22 22:49:34.126 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.0.Final
+2025-11-22 22:49:34.146 [main] INFO  com.smarthome.SmartHomeApplication - Starting SmartHomeApplication using Java 17.0.12 with PID 25548 (D:\java-project-mod\springboot-smarthome-mqtt\target\classes started by 12187 in D:\java-project-mod\springboot-smarthome-mqtt)
+2025-11-22 22:49:34.148 [main] DEBUG com.smarthome.SmartHomeApplication - Running with Spring Boot v3.1.0, Spring v6.0.9
+2025-11-22 22:49:34.148 [main] INFO  com.smarthome.SmartHomeApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-22 22:49:34.981 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-11-22 22:49:34.982 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-22 22:49:34.982 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.8]
+2025-11-22 22:49:35.031 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-22 22:49:35.356 [main] INFO  com.smarthome.config.MqttConfig - 配置MQTT消息发送处理器
+2025-11-22 22:49:35.371 [main] INFO  com.smarthome.config.MqttConfig - MQTT连接配置完成 - Broker: tcp://localhost:1883, 用户名: admin, 客户端ID: smart-home-server-67b273be-e428-443a-9bf9-939d6908f849
+2025-11-22 22:49:35.402 [main] INFO  com.smarthome.config.MqttConfig - 创建MQTT输入通道
+2025-11-22 22:49:35.412 [main] INFO  com.smarthome.config.MqttConfig - 创建MQTT输出通道
+2025-11-22 22:49:35.413 [main] INFO  com.smarthome.config.MqttConfig - 开始配置MQTT订阅 - 主题列表:
+2025-11-22 22:49:35.413 [main] INFO  com.smarthome.config.MqttConfig - 1. 火灾报警主题: subTempTip
+2025-11-22 22:49:35.413 [main] INFO  com.smarthome.config.MqttConfig - 2. 历史记录查询主题: pubHistory
+2025-11-22 22:49:35.413 [main] INFO  com.smarthome.config.MqttConfig - 3. 灯光控制主题: pubLighting
+2025-11-22 22:49:35.413 [main] INFO  com.smarthome.config.MqttConfig - 创建MQTT订阅适配器 - 客户端ID: smart-home-server-67b273be-e428-443a-9bf9-939d6908f849-inbound
+2025-11-22 22:49:35.418 [main] INFO  com.smarthome.config.MqttConfig - MQTT订阅配置完成 - 已订阅所有主题
+2025-11-22 22:49:35.431 [main] INFO  com.smarthome.config.MqttConfig - 配置MQTT消息处理器
+2025-11-22 22:49:35.765 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-11-22 22:49:35.768 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-11-22 22:49:35.771 [main] ERROR org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter - Exception while unsubscribing
+org.eclipse.paho.client.mqttv3.MqttException: 客户机未连接
+	at org.eclipse.paho.client.mqttv3.internal.ExceptionHelper.createMqttException(ExceptionHelper.java:31) ~[org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.internal.ClientComms.sendNoWait(ClientComms.java:205) ~[org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1244) ~[org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1195) ~[org.eclipse.paho.client.mqttv3-1.2.5.jar:?]
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.doStop(MqttPahoMessageDrivenChannelAdapter.java:203) [spring-integration-mqtt-6.1.0.jar:6.1.0]
+	at org.springframework.integration.endpoint.AbstractEndpoint.stop(AbstractEndpoint.java:176) [spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.endpoint.AbstractEndpoint.destroy(AbstractEndpoint.java:125) [spring-integration-core-6.1.0.jar:6.1.0]
+	at org.springframework.integration.mqtt.inbound.AbstractMqttMessageDrivenChannelAdapter.destroy(AbstractMqttMessageDrivenChannelAdapter.java:215) [spring-integration-mqtt-6.1.0.jar:6.1.0]
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.destroy(MqttPahoMessageDrivenChannelAdapter.java:227) [spring-integration-mqtt-6.1.0.jar:6.1.0]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:201) [spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587) [spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559) [spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1189) [spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520) [spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1182) [spring-beans-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1108) [spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) [spring-context-6.0.9.jar:6.0.9]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:733) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:435) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:311) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1305) [spring-boot-3.1.0.jar:3.1.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1294) [spring-boot-3.1.0.jar:3.1.0]
+	at com.smarthome.SmartHomeApplication.main(SmartHomeApplication.java:9) [classes/:?]
+2025-11-22 22:50:05.780 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2025-11-22 22:50:05.781 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-11-22 22:50:05.794 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2025-11-22 22:50:05.794 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8081"]
+2025-11-22 22:50:05.819 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
